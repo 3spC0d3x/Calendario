@@ -1,0 +1,5 @@
+# datos personales (eventos, estado de iCloud, registros)
+bin/
+datos/
+*.log
+*.bak
