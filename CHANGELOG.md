@@ -6,6 +6,8 @@ Todos los cambios importantes de GHOST//CALENDARIO. Formato basado en [Keep a Ch
 
 ### Añadido
 - GitHub Actions: compila `CalendarioApp.exe` en Windows y comprueba el JavaScript de la web en cada cambio, con insignia en el README.
+- README en inglés (la versión en español pasa a `README.es.md`).
+- Análisis de seguridad con CodeQL y avisos de Dependabot para las dependencias.
 
 ## [1.0.0] - 2026-12-13
 

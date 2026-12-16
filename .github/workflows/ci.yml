@@ -14,7 +14,7 @@ jobs:
     name: Compilar en Windows (.NET Framework 4)
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Compilar bin\CalendarioApp.exe con build.cmd
         shell: cmd
         run: build.cmd

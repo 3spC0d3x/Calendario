@@ -1,91 +1,96 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="GHOST//CALENDARIO — calendario de bandeja con avisos e iCloud by 3spC0d3x" width="100%">
+  <img src="assets/banner.svg" alt="GHOST//CALENDARIO — tray calendar with reminders and iCloud by 3spC0d3x" width="100%">
 </p>
 
 <p align="center">
-  <img alt="autor" src="https://img.shields.io/badge/BY-3spC0d3x-f5e642?style=for-the-badge&labelColor=0a0c12">
-  <img alt="versión" src="https://img.shields.io/badge/v1.0.0-GHOST%2F%2FIDE-ff405c?style=for-the-badge&labelColor=0a0c12">
-  <img alt="plataforma" src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-55f6ff?style=for-the-badge&labelColor=0a0c12">
-  <img alt="c#" src="https://img.shields.io/badge/C%23-.NET%20FRAMEWORK%204%20%C2%B7%20SIN%20PAQUETES-55f6ff?style=for-the-badge&labelColor=0a0c12">
+  <img alt="author" src="https://img.shields.io/badge/BY-3spC0d3x-f5e642?style=for-the-badge&labelColor=0a0c12">
+  <img alt="version" src="https://img.shields.io/badge/v1.0.0-GHOST%2F%2FIDE-ff405c?style=for-the-badge&labelColor=0a0c12">
+  <img alt="platform" src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-55f6ff?style=for-the-badge&labelColor=0a0c12">
+  <img alt="c#" src="https://img.shields.io/badge/C%23-.NET%20FRAMEWORK%204%20%C2%B7%20NO%20PACKAGES-55f6ff?style=for-the-badge&labelColor=0a0c12">
   <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/ci.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/ci.yml?branch=main&label=BUILD&style=for-the-badge&labelColor=0a0c12"></a>
-  <img alt="licencia" src="https://img.shields.io/badge/LICENCIA-MIT-f5e642?style=for-the-badge&labelColor=0a0c12">
+  <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/codeql.yml"><img alt="codeql" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/codeql.yml?branch=main&label=CODEQL&style=for-the-badge&labelColor=0a0c12"></a>
+  <img alt="license" src="https://img.shields.io/badge/LICENSE-MIT-f5e642?style=for-the-badge&labelColor=0a0c12">
 </p>
 
-<p align="center"><code>// ICONO JUNTO AL RELOJ · AVISOS PROPIOS · WEB LOCAL · SINCRONIZACIÓN CON iCLOUD //</code></p>
+<p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
+
+<p align="center"><code>// ICON NEXT TO THE CLOCK · OWN REMINDERS · LOCAL WEB PAGE · iCLOUD SYNC //</code></p>
 
 ---
 
-## ▌ `01` · QUÉ ES
+## ▌ `01` · WHAT IT IS
 
-**GHOST//CALENDARIO** es un calendario personal para Windows que vive en la **bandeja del sistema**
-(junto al reloj). Junta en un sitio tus **eventos propios** y las **entregas de un curso**, te avisa el día
-antes y el mismo día, y puede sincronizarse con el **Calendario del iPhone** a través de iCloud.
+**GHOST//CALENDARIO** is a personal calendar for Windows that lives in the **system tray** (next to
+the clock). It brings your **own events** and a **course's deadlines** together, reminds you the day
+before and on the day, and can sync with the **iPhone Calendar** through iCloud.
 
 <p align="center">
-  <img src="assets/web.png" alt="Vista mensual de GHOST//CALENDARIO con eventos de ejemplo" width="820"><br>
-  <sub><code>CAPTURA CON DATOS DE EJEMPLO</code></sub>
+  <img src="assets/web.png" alt="GHOST//CALENDARIO month view with sample events" width="820"><br>
+  <sub><code>SCREENSHOT WITH SAMPLE DATA</code></sub>
 </p>
 
-## ▌ `02` · QUÉ TRAE
+> The interface is in Spanish.
 
-| Pieza | Qué hace |
+## ▌ `02` · WHAT'S INCLUDED
+
+| Part | What it does |
 |---|---|
-| `APP DE BANDEJA` | `CalendarioApp.exe`: icono junto al reloj, mini calendario con clic y **avisos propios** (ventanas siempre encima, con sonido suave), también si Windows tiene las notificaciones apagadas. |
-| `WEB LOCAL` | Vista mensual, agenda por fecha, filtros y formulario de eventos en `http://127.0.0.1:47321/`. Abierta como archivo también funciona (guarda en el navegador). |
-| `ENTREGAS DEL CURSO` | Lista editable en `web/index.html` (`tasks` y `gradebook`): fechas, estados y notas. Las cerradas no avisan. |
-| `iCLOUD (CalDAV)` | Sincroniza en los dos sentidos con un calendario **«Mi calendario»** de tu cuenta de Apple (también lo que añades con Siri). |
-| `APP DE iPHONE` | Código fuente SwiftUI en `ios/` (opcional, se compila con [xtool](https://github.com/xtool-org/xtool) desde WSL). |
+| `TRAY APP` | `CalendarioApp.exe`: icon next to the clock, mini calendar on click and **its own reminders** (always-on-top windows with a soft sound), even when Windows notifications are turned off. |
+| `LOCAL WEB PAGE` | Month view, agenda by date, filters and event form at `http://127.0.0.1:47321/`. Opened as a file it also works (saves in the browser). |
+| `COURSE DEADLINES` | Editable list in `web/index.html` (`tasks` and `gradebook`): dates, states and grades. Closed ones don't remind you. |
+| `iCLOUD (CalDAV)` | Two-way sync with a **"Mi calendario"** calendar in your Apple account (including what you add with Siri). |
+| `iPHONE APP` | SwiftUI source code in `ios/` (optional, built with [xtool](https://github.com/xtool-org/xtool) from WSL). |
 
-## ▌ `03` · CÓMO SE USA
+## ▌ `03` · HOW TO USE IT
 
-Sin instalar nada: usa el compilador de C# que ya trae Windows (.NET Framework 4).
+Nothing to install: it uses the C# compiler that already ships with Windows (.NET Framework 4).
 
 ```powershell
-.\build.cmd                         # compila bin\CalendarioApp.exe
-.\ACTIVAR-INICIO.cmd                # arranca con Windows (solo tu usuario, sin administrador)
-.\QUITAR-INICIO.cmd                 # lo quita
-bin\CalendarioApp.exe --probar      # lanza un aviso de prueba
-bin\CalendarioApp.exe --mini        # abre el mini calendario
+.\build.cmd                         # builds bin\CalendarioApp.exe
+.\ACTIVAR-INICIO.cmd                # start with Windows (your user only, no admin)
+.\QUITAR-INICIO.cmd                 # remove it
+bin\CalendarioApp.exe --probar      # shows a test reminder
+bin\CalendarioApp.exe --mini        # opens the mini calendar
 ```
 
-O descarga el zip con el `.exe` ya compilado desde [**Releases**](../../releases).
+Or download the zip with the ready-built `.exe` from [**Releases**](../../releases).
 
-**Tus entregas:** edita la lista `tasks` de `web/index.html` con el formato
-`['id','Asignatura','Título','dd/mm/aaaa']` y sus estados en `gradebook`. La app la relee sola.
+**Your deadlines:** edit the `tasks` list in `web/index.html` using the format
+`['id','Subject','Title','dd/mm/yyyy']` and their states in `gradebook`. The app reloads it by itself.
 
-Cada cambio se compila solo en **GitHub Actions** (Windows) y se comprueba el JavaScript de la web; la insignia
-**BUILD** de arriba muestra el resultado. Historial de versiones en [CHANGELOG.md](CHANGELOG.md).
+Every change is built automatically on **GitHub Actions** (Windows) and the page's JavaScript is checked; the
+**BUILD** badge above shows the result. **CodeQL** scans the C# code. Version history in [CHANGELOG.md](CHANGELOG.md).
 
-## ▌ `04` · CONECTAR CON EL iPHONE (opcional)
+## ▌ `04` · CONNECT TO THE iPHONE (optional)
 
-1. Crea una **contraseña específica de app** en [account.apple.com](https://account.apple.com) → *Inicio de sesión y seguridad*.
-2. Doble clic en **`CONECTAR-IPHONE.cmd`** y escribe tu Apple ID y esa contraseña.
-3. En el iPhone, el calendario **«Mi calendario»** aparece solo en la app Calendario.
+1. Create an **app-specific password** at [account.apple.com](https://account.apple.com) → *Sign-In and Security*.
+2. Double-click **`CONECTAR-IPHONE.cmd`** and type your Apple ID and that password.
+3. On the iPhone, the **"Mi calendario"** calendar shows up in the Calendar app by itself.
 
-**App nativa de iPhone (avanzado):** `CONFIGURAR-XTOOL.cmd` (una vez) y luego `INSTALAR-APP-IPHONE.cmd`
-con el iPhone por cable. Necesita WSL con Ubuntu, Swift y `usbipd`. Con Apple ID gratuito la firma dura 7 días.
+**Native iPhone app (advanced):** `CONFIGURAR-XTOOL.cmd` (once) and then `INSTALAR-APP-IPHONE.cmd`
+with the iPhone plugged in. Needs WSL with Ubuntu, Swift and `usbipd`. With a free Apple ID the signature lasts 7 days.
 
-## ▌ `05` · PRIVACIDAD Y SEGURIDAD
+## ▌ `05` · PRIVACY AND SECURITY
 
-- La contraseña de Apple se guarda **cifrada en el Administrador de credenciales de Windows**, nunca en archivos.
-- Tus eventos van a `datos\eventos.json` (con `.bak`) y el estado de sincronización a `datos\icloud.json`.
-  La carpeta `datos\` está en `.gitignore`: **no la subas**.
-- El servidor web solo escucha en `127.0.0.1` y comprueba `Host`/`Origin`.
-- Solo habla con `caldav.icloud.com` (HTTPS) y únicamente si lo conectas.
+- The Apple password is stored **encrypted in Windows Credential Manager**, never in files.
+- Your events go to `datos\eventos.json` (with a `.bak`) and the sync state to `datos\icloud.json`.
+  The `datos\` folder is in `.gitignore`: **don't upload it**.
+- The web server only listens on `127.0.0.1` and checks `Host`/`Origin`.
+- It only talks to `caldav.icloud.com` (HTTPS), and only if you connect it.
 
-## ▌ `06` · ESTRUCTURA
+## ▌ `06` · STRUCTURE
 
 ```
-src\CalendarioApp.cs   app de bandeja, avisos, mini calendario y servidor local
-src\Sync.cs            sincronización CalDAV con iCloud y credenciales de Windows
-web\index.html         web GHOST//IDE (vista mensual, agenda, entregas del curso)
-ios\                   app SwiftUI para iPhone (opcional)
-build.cmd · instalar.ps1 · *.cmd   compilar, arranque con Windows, conectar iPhone
+src\CalendarioApp.cs   tray app, reminders, mini calendar and local server
+src\Sync.cs            CalDAV sync with iCloud and Windows credentials
+web\index.html         GHOST//IDE page (month view, agenda, course deadlines)
+ios\                   SwiftUI iPhone app (optional)
+build.cmd · instalar.ps1 · *.cmd   build, start with Windows, connect iPhone
 ```
 
 ---
 
 <p align="center">
-  <code>© 2026 3spC0d3x · GHOST//IDE · LICENCIA MIT</code><br>
-  <sub>Úsalo, cámbialo y compártelo libremente manteniendo el aviso de copyright. Ver <a href="LICENSE">LICENSE</a>.</sub>
+  <code>© 2026 3spC0d3x · GHOST//IDE · MIT LICENSE</code><br>
+  <sub>Use it, change it and share it freely, keeping the copyright notice. See <a href="LICENSE">LICENSE</a>.</sub>
 </p>
