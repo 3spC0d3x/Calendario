@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Compilar en Windows (.NET Framework 4)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar bin\CalendarioApp.exe con build.cmd
+        shell: cmd
+        run: build.cmd
+      - name: Comprobar que el exe existe y es un ejecutable .NET
+        shell: pwsh
+        run: |
+          $exe = "bin\CalendarioApp.exe"
+          if (-not (Test-Path $exe)) { throw "No se generó $exe" }
+          $asm = [System.Reflection.AssemblyName]::GetAssemblyName((Resolve-Path $exe))
+          "OK: $($asm.FullName) · $((Get-Item $exe).Length) bytes"
+      - name: Comprobar el JavaScript de la web
+        shell: pwsh
+        run: |
+          $html = Get-Content web\index.html -Raw -Encoding UTF8
+          $scripts = [regex]::Matches($html, '(?s)<script>(.*?)</script>') | ForEach-Object { $_.Groups[1].Value }
+          if (-not $scripts) { throw "No hay <script> en web\index.html" }
+          $scripts -join "`n;`n" | Set-Content $env:RUNNER_TEMP\web.js -Encoding UTF8
+          node --check $env:RUNNER_TEMP\web.js
+          "OK: $($scripts.Count) bloque(s) de script sin errores de sintaxis"

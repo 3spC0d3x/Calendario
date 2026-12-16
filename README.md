@@ -7,6 +7,7 @@
   <img alt="versión" src="https://img.shields.io/badge/v1.0.0-GHOST%2F%2FIDE-ff405c?style=for-the-badge&labelColor=0a0c12">
   <img alt="plataforma" src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-55f6ff?style=for-the-badge&labelColor=0a0c12">
   <img alt="c#" src="https://img.shields.io/badge/C%23-.NET%20FRAMEWORK%204%20%C2%B7%20SIN%20PAQUETES-55f6ff?style=for-the-badge&labelColor=0a0c12">
+  <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/ci.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/ci.yml?branch=main&label=BUILD&style=for-the-badge&labelColor=0a0c12"></a>
   <img alt="licencia" src="https://img.shields.io/badge/LICENCIA-MIT-f5e642?style=for-the-badge&labelColor=0a0c12">
 </p>
 
@@ -35,7 +36,7 @@ antes y el mismo día, y puede sincronizarse con el **Calendario del iPhone** a 
 | `iCLOUD (CalDAV)` | Sincroniza en los dos sentidos con un calendario **«Mi calendario»** de tu cuenta de Apple (también lo que añades con Siri). |
 | `APP DE iPHONE` | Código fuente SwiftUI en `ios/` (opcional, se compila con [xtool](https://github.com/xtool-org/xtool) desde WSL). |
 
-## ▌ `03` · INSTALAR Y USAR
+## ▌ `03` · CÓMO SE USA
 
 Sin instalar nada: usa el compilador de C# que ya trae Windows (.NET Framework 4).
 
@@ -51,6 +52,9 @@ O descarga el zip con el `.exe` ya compilado desde [**Releases**](../../releases
 
 **Tus entregas:** edita la lista `tasks` de `web/index.html` con el formato
 `['id','Asignatura','Título','dd/mm/aaaa']` y sus estados en `gradebook`. La app la relee sola.
+
+Cada cambio se compila solo en **GitHub Actions** (Windows) y se comprueba el JavaScript de la web; la insignia
+**BUILD** de arriba muestra el resultado. Historial de versiones en [CHANGELOG.md](CHANGELOG.md).
 
 ## ▌ `04` · CONECTAR CON EL iPHONE (opcional)
 
