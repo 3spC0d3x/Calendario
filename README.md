@@ -1,15 +1,18 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="GHOST//CALENDARIO — tray calendar with reminders and iCloud by 3spC0d3x" width="100%">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-movil.svg">
+    <img src="assets/banner.svg" alt="CALENDARIO — tray calendar with reminders and iCloud, by 3spC0d3x" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img alt="author" src="https://img.shields.io/badge/BY-3spC0d3x-f5e642?style=for-the-badge&labelColor=0a0c12">
-  <img alt="version" src="https://img.shields.io/badge/v1.0.0-GHOST%2F%2FIDE-ff405c?style=for-the-badge&labelColor=0a0c12">
-  <img alt="platform" src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-55f6ff?style=for-the-badge&labelColor=0a0c12">
-  <img alt="c#" src="https://img.shields.io/badge/C%23-.NET%20FRAMEWORK%204%20%C2%B7%20NO%20PACKAGES-55f6ff?style=for-the-badge&labelColor=0a0c12">
-  <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/ci.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/ci.yml?branch=main&label=BUILD&style=for-the-badge&labelColor=0a0c12"></a>
-  <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/codeql.yml"><img alt="codeql" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/codeql.yml?branch=main&label=CODEQL&style=for-the-badge&labelColor=0a0c12"></a>
-  <img alt="license" src="https://img.shields.io/badge/LICENSE-MIT-f5e642?style=for-the-badge&labelColor=0a0c12">
+  <img alt="author" src="https://img.shields.io/badge/BY-3spC0d3x-ffffff?style=for-the-badge&labelColor=000000">
+  <img alt="version" src="https://img.shields.io/badge/VERSION-1.0.0-2b2b2b?style=for-the-badge&labelColor=000000">
+  <img alt="platform" src="https://img.shields.io/badge/WINDOWS-10%20%2F%2011-2b2b2b?style=for-the-badge&labelColor=000000">
+  <img alt="c#" src="https://img.shields.io/badge/C%23-.NET%20FRAMEWORK%204%20%C2%B7%20NO%20PACKAGES-2b2b2b?style=for-the-badge&labelColor=000000">
+  <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/ci.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/ci.yml?branch=main&label=BUILD&style=for-the-badge&labelColor=000000&color=2b2b2b"></a>
+  <a href="https://github.com/3spC0d3x/Calendario/actions/workflows/codeql.yml"><img alt="codeql" src="https://img.shields.io/github/actions/workflow/status/3spC0d3x/Calendario/codeql.yml?branch=main&label=CODEQL&style=for-the-badge&labelColor=000000&color=2b2b2b"></a>
+  <img alt="license" src="https://img.shields.io/badge/LICENSE-MIT-2b2b2b?style=for-the-badge&labelColor=000000">
 </p>
 
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
@@ -18,7 +21,7 @@
 
 ---
 
-## ▌ `01` · WHAT IT IS
+## `01 /` What it is
 
 **GHOST//CALENDARIO** is a personal calendar for Windows that lives in the **system tray** (next to
 the clock). It brings your **own events** and a **course's deadlines** together, reminds you the day
@@ -31,7 +34,7 @@ before and on the day, and can sync with the **iPhone Calendar** through iCloud.
 
 > The interface is in Spanish.
 
-## ▌ `02` · WHAT'S INCLUDED
+## `02 /` What's included
 
 | Part | What it does |
 |---|---|
@@ -41,7 +44,7 @@ before and on the day, and can sync with the **iPhone Calendar** through iCloud.
 | `iCLOUD (CalDAV)` | Two-way sync with a **"Mi calendario"** calendar in your Apple account (including what you add with Siri). |
 | `iPHONE APP` | SwiftUI source code in `ios/` (optional, built with [xtool](https://github.com/xtool-org/xtool) from WSL). |
 
-## ▌ `03` · HOW TO USE IT
+## `03 /` How to use it
 
 Nothing to install: it uses the C# compiler that already ships with Windows (.NET Framework 4).
 
@@ -61,7 +64,7 @@ Or download the zip with the ready-built `.exe` from [**Releases**](../../releas
 Every change is built automatically on **GitHub Actions** (Windows) and the page's JavaScript is checked; the
 **BUILD** badge above shows the result. **CodeQL** scans the C# code. Version history in [CHANGELOG.md](CHANGELOG.md).
 
-## ▌ `04` · CONNECT TO THE iPHONE (optional)
+## `04 /` Connect to the iPhone (optional)
 
 1. Create an **app-specific password** at [account.apple.com](https://account.apple.com) → *Sign-In and Security*.
 2. Double-click **`CONECTAR-IPHONE.cmd`** and type your Apple ID and that password.
@@ -70,7 +73,7 @@ Every change is built automatically on **GitHub Actions** (Windows) and the page
 **Native iPhone app (advanced):** `CONFIGURAR-XTOOL.cmd` (once) and then `INSTALAR-APP-IPHONE.cmd`
 with the iPhone plugged in. Needs WSL with Ubuntu, Swift and `usbipd`. With a free Apple ID the signature lasts 7 days.
 
-## ▌ `05` · PRIVACY AND SECURITY
+## `05 /` Privacy and security
 
 - The Apple password is stored **encrypted in Windows Credential Manager**, never in files.
 - Your events go to `datos\eventos.json` (with a `.bak`) and the sync state to `datos\icloud.json`.
@@ -78,7 +81,7 @@ with the iPhone plugged in. Needs WSL with Ubuntu, Swift and `usbipd`. With a fr
 - The web server only listens on `127.0.0.1` and checks `Host`/`Origin`.
 - It only talks to `caldav.icloud.com` (HTTPS), and only if you connect it.
 
-## ▌ `06` · STRUCTURE
+## `06 /` Structure
 
 ```
 src\CalendarioApp.cs   tray app, reminders, mini calendar and local server
@@ -91,6 +94,6 @@ build.cmd · instalar.ps1 · *.cmd   build, start with Windows, connect iPhone
 ---
 
 <p align="center">
-  <code>© 2026 3spC0d3x · GHOST//IDE · MIT LICENSE</code><br>
+  <code>© 2026 3spC0d3x · MIT LICENSE</code><br>
   <sub>Use it, change it and share it freely, keeping the copyright notice. See <a href="LICENSE">LICENSE</a>.</sub>
 </p>
